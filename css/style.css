@@ -1,0 +1,107 @@
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* Global */
+body {
+  font-family: "Raleway", sans-serif;
+}
+
+html {
+  scroll-padding-top: 56px;
+}
+
+.ayrac {
+  border-top: 3px solid #343a40;
+  max-width: 250px;
+  margin: 25px auto;
+  opacity: 1;
+}
+
+.igri {
+  color: #343a40;
+  position: relative;
+  top: -55px;
+  font-size: 40px;
+  border: 5px solid #f2f2f2;
+  background-color: #f2f2f2;
+}
+
+.ibeyaz {
+  color: #343a40;
+  position: relative;
+  top: -55px;
+  font-size: 40px;
+  border: 5px solid #ffffff;
+  background-color: #ffffff;
+}
+
+/* Slider */
+.w-100-height {
+  width: 100%;
+  height: 93vh;
+  object-fit: cover;
+}
+
+.carousel-inner {
+  position: relative;
+}
+
+.carousel-inner::before {
+  position: absolute;
+  top: 0;
+  left: 0;
+  content: "";
+  background-color: rgba(0, 0, 0, 0.3);
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* Hakkımızda */
+.hakkimizda {
+  background-color: #f2f2f2;
+}
+
+/* Ekibimiz */
+.team-img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.ekip-card {
+  cursor: pointer;
+  transition: all 0.5s ease-in-out;
+  border: 1px solid transparent;
+}
+.ekip-card:hover {
+  transform: translateY(-10px);
+  border: 1px solid #198754;
+}
+
+/* Galeri */
+.galeri {
+  background-color: #f2f2f2;
+}
+
+.figure {
+  cursor: pointer;
+  transition: all 0.5s ease-in;
+}
+.figure:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive Design */
+@media (max-width: 576px) {
+  .navbar-brand {
+    font-size: 15px;
+  }
+  .navbar-toggler {
+    font-size: 18px;
+    padding: 4px 10px;
+  }
+  .nav-link {
+    font-size: 13px;
+  }
+}
